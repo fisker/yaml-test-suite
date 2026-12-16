@@ -45,7 +45,6 @@
     "lint:markdown": "markdownlint-cli2",
     "lint:package-json": "yarn run fix:package-json --check",
     "lint:prettier": "prettier . --check",
-    "prepare": "husky install",
     "release": "run-s fix test dist",
     "test": "run-p test:js test:types",
     "test:js": "node --test",
