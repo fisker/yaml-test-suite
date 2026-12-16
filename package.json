@@ -68,7 +68,7 @@
   },
   "devDependencies": {
     "@fisker/eslint-config": "15.2.0",
-    "@fisker/lint-staged-config": "3.3.5",
+    "@fisker/lint-staged-config": "4.0.1",
     "@fisker/markdownlint-cli2-config": "0.0.3",
     "@fisker/prettier-config": "5.2.0",
     "@fisker/release-it-config": "6.0.2",
