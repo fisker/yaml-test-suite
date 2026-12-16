@@ -48,9 +48,9 @@
     "prepare": "husky install",
     "release": "run-s fix test dist",
     "test": "run-p test:js test:types",
-    "test-coverage": "c8 yarn test",
     "test:js": "node --test",
     "test:types": "tsd",
+    "test-coverage": "c8 yarn test",
     "update": "yarn build"
   },
   "c8": {
